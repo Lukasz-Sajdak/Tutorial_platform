@@ -18,6 +18,12 @@
                 <p class="text-gray-600 mt-1">
                     Przeglądaj poradniki lub wybierz interesującą Cię kategorię.
                 </p>
+                <div class="mt-4">
+                    <a href="{{ route('tutorials.index') }}"
+                    class="inline-block bg-gray-800 text-white px-4 py-2 rounded-md hover:bg-gray-700">
+                        Wszystkie poradniki
+                    </a>
+                </div>
             </div>
 
             {{-- Kategorie --}}
